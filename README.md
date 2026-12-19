@@ -6,7 +6,6 @@
 
 ## Fullstack Developer • UI/UX Designer • AI Enthusiast
 
-- 👦🏻 Pronouns: He/Him
 - 🌱 Experienced in Python, HTML, CSS, JavaScript, TypeScript, React, Next.js & Remix
 - 🧠 Exploring AI, Machine Learning & Intelligent Systems
 
